@@ -1,0 +1,6 @@
+{
+  "name": "FF Performance Booster",
+  "description": "An application to optimize device settings for Free Fire, including screen smoothness and sensitivity adjustments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
